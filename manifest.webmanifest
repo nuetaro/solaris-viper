@@ -1,0 +1,33 @@
+{
+  "name": "solaris-viper — 機械要塞ア・バオア・クー",
+  "short_name": "solaris-viper",
+  "description": "7ステージ構成（グラディウスII高速スクロール面含む）・グラディウスII準拠パワーアップ・AI学習デモ・統合スタジオエディタ搭載の横スクロールシューティング",
+  "start_url": "./solaris_viper.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

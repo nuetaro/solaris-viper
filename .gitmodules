@@ -1,0 +1,9 @@
+[submodule "windows/third_party/go-webview2"]
+	path = windows/third_party/go-webview2
+	url = https://github.com/jchv/go-webview2.git
+[submodule "windows/third_party/go-winloader"]
+	path = windows/third_party/go-winloader
+	url = https://github.com/jchv/go-winloader.git
+[submodule "windows/third_party/rsrc"]
+	path = windows/third_party/rsrc
+	url = https://github.com/akavel/rsrc.git
